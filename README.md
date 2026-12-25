@@ -1,6 +1,9 @@
+[README (1).md](https://github.com/user-attachments/files/36838502/README.1.md)
 # OrcaSlicer Profiles for Flashforge Creator 5 and Creator 5 Pro (Wipe Tower Fix)
 
 Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime tower) crashes.
+
+Based on the Kreativling profiles for the Anycubic Kobra S1, adapted to the Creator 5 (Pro). Status: 23 December 2026.
 
 **Download:** get the ZIP from the [latest release](../../releases/latest).
 
@@ -20,7 +23,7 @@ Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime t
 
 **Problem:** the tower falls over, or the nozzle crashes into it. The "Retract at toolchange" setting ignores its unretract value and pushes the filament fully back. During long pauses filament oozes out and forms a blob, which can catch on the tower.
 
-**Fix:** a custom G-code command at the end of the extruder G-code. The wipe tower is also deliberately less rigid, so in a collision the tower gives way before the nozzle is damaged.
+**Fix:** the V4.90 printer profile does not use "Retract at toolchange". It uses its own custom G-code command at the extruder end instead, which prevents the blob. The wipe tower is also deliberately less rigid, so in a collision the tower gives way before the nozzle is damaged. With this setup the problem has not occurred again. The new wipe tower also weighs only a few grams.
 
 <img src="wipe-towers.webp" width="600" alt="Wipe towers from test prints">
 
@@ -31,8 +34,9 @@ Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime t
 - Support for multiple nozzle sizes
 - Purge line for every used extruder in the start G-code, so no manual loading on the display is needed (just insert the filament until the clamp lever grips it)
 - Better print stability and surface quality, less ringing and VFA
-- Tuned seams, bed adhesion, overhangs and bridges
-- Settings for several build plate types
+- Scarf seam (almost invisible) enabled and tuned in all profiles
+- Tuned bed adhesion, overhangs and bridges
+- Settings for textured PEI, smooth, holographic, carbon-look and other build plates
 - Fuzzy light PETG, optimized transparent PETG
 - Support interface profiles using a second material
 - Internal air filtering above 250 °C nozzle temperature, plus 2 minutes after the print
@@ -41,7 +45,9 @@ Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime t
 
 ## Materials
 
-PLA, PLA Silk, PETG, PCTG, TPU 95A, PEBA 90A (with PLA support), TPE 83A*, TPU 70A*, Nylon PA12, Nylon EasyPA, CPE HG100, CPE HT
+- **Standard:** PLA, PLA Silk, PETG, PCTG
+- **Flexible:** TPU 95A, PEBA 90A (e.g. airless basketball, with PLA supports), TPE 83A (eSUN)*, TPU 70A (Recreus)*
+- **Technical:** Nylon PA12, Nylon EasyPA (SUNLU), CPE HG100 (Fillamentum), CPE HT (Fiberlogy)
 
 \* requires the extruder mod
 
@@ -79,7 +85,7 @@ Enter host type, IP address, API key and serial number in the print host setting
 
 ## Soft TPU extruder mod
 
-The stock extruder handles TPU down to 90A. The included STP part allows TPU down to 70A. I recommend printing it in nylon (PETG also works). It may need some sanding to fit.
+The stock extruder handles TPU down to 90A. The included STP part allows TPU down to 70A. I recommend printing it in nylon (PETG also works). It may need some sanding so that it fits exactly and the gears still turn very easily after installation.
 
 <img src="tpu-mod-1.jpg" width="300" alt="Soft TPU extruder mod"> <img src="tpu-mod-2.jpg" width="300" alt="Soft TPU extruder mod, detail">
 
