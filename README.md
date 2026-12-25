@@ -46,10 +46,10 @@ Based on the Kreativling profiles for the Anycubic Kobra S1, adapted to the Crea
 ## Materials
 
 - **Standard:** PLA, PLA Silk, PETG, PCTG
-- **Flexible:** TPU 95A, PEBA 90A (e.g. airless basketball, with PLA supports), TPE 83A (eSUN)*, TPU 70A (Recreus)*
+- **Flexible:** TPU 95A, PEBA 90A (e.g. airless basketball, with PLA supports), TPE 83A (eSUN)✻, TPU 70A (Recreus)✻
 - **Technical:** Nylon PA12, Nylon EasyPA (SUNLU), CPE HG100 (Fillamentum), CPE HT (Fiberlogy)
 
-\* requires the extruder mod - included in the zip file
+✻ requires the extruder mod - included in the zip file
 
 ## Installation
 
