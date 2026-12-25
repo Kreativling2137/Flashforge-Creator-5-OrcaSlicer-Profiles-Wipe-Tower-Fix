@@ -80,6 +80,7 @@ Based on the Kreativling profiles for the Anycubic Kobra S1, adapted to the Crea
 ## Connect the printer
 
 Enter host type, IP address, API key and serial number in the print host settings.
+The connection data is on the printer's nameplate.
 
 <img src="connect-printer.webp" width="600" alt="Print host settings dialog">
 
@@ -87,11 +88,11 @@ Enter host type, IP address, API key and serial number in the print host setting
 
 The stock extruder handles TPU down to 90A. The included STP part allows TPU down to 70A. I recommend printing it in nylon (PETG also works). It may need some sanding so that it fits exactly and the gears still turn very easily after installation.
 
-<img src="tpu-mod-1.jpg" width="300" alt="Soft TPU extruder mod"> <img src="tpu-mod-2.jpg" width="300" alt="Soft TPU extruder mod, detail">
+<img src="tpu-mod-1.jpg" width="300" alt="Soft TPU extruder mod"> <img src="tpu-mod-2.jpg" width="300" alt="Soft TPU extruder mod, detail"> 
 
 ## Tools
 
-[FlashForgeUI](https://github.com/Parallel-7/FlashForgeUI-Electron) for camera view and remote control. The connection data is on the printer's nameplate.
+[FlashForgeUI](https://github.com/Parallel-7/FlashForgeUI-Electron) for camera view and remote control. 
 
 ## Questions and support
 
