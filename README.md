@@ -1,4 +1,3 @@
-
 # OrcaSlicer Profiles for Flashforge Creator 5 and Creator 5 Pro (Wipe Tower Fix)
 
 Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime tower) crashes.
@@ -7,7 +6,7 @@ Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime t
 
 **Questions?** Ask in the [3D printing forum thread](https://forum.drucktipps3d.de/forum/thread/49762-flashforge-creator-5-pro-slicer-profile/).
 
-<img src="images/multicolor-print.webp" width="600" alt="Multicolor print on the Creator 5">
+<img src="multicolor-print.webp" width="600" alt="Multicolor print on the Creator 5">
 
 ## Tested with
 
@@ -23,9 +22,9 @@ Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime t
 
 **Fix:** a custom G-code command at the end of the extruder G-code. The wipe tower is also deliberately less rigid, so in a collision the tower gives way before the nozzle is damaged.
 
-<img src="images/wipe-towers.webp" width="600" alt="Wipe towers from test prints">
+<img src="wipe-towers.webp" width="600" alt="Wipe towers from test prints">
 
-<img src="images/wipe-tower-top.webp" width="400" alt="Top view of a wipe tower">
+<img src="wipe-tower-top.webp" width="400" alt="Top view of a wipe tower">
 
 ## Features
 
@@ -38,7 +37,7 @@ Printer, filament and process profiles (V4.9) with a fix for wipe tower (prime t
 - Support interface profiles using a second material
 - Internal air filtering above 250 °C nozzle temperature, plus 2 minutes after the print
 
-<img src="images/print-spheres.webp" width="400" alt="Printed lattice spheres with supports">
+<img src="print-spheres.webp" width="400" alt="Printed lattice spheres with supports">
 
 ## Materials
 
@@ -50,39 +49,39 @@ PLA, PLA Silk, PETG, PCTG, TPU 95A, PEBA 90A (with PLA support), TPE 83A*, TPU 7
 
 1. Download and unzip the release. Start OrcaSlicer.
 
-   <img src="images/1-start.png" width="600" alt="OrcaSlicer start screen">
+   <img src="1-start.png" width="600" alt="OrcaSlicer start screen">
 
 2. Choose **File > Import > Import Configs** (German UI: *Datei > Importieren > Konfigurationen importieren*).
 
-   <img src="images/2-import-menu.png" width="500" alt="Import Configs menu">
+   <img src="2-import-menu.png" width="500" alt="Import Configs menu">
 
 3. Open the folder for your printer (**Creator 5** or **Creator 5 Pro**). Import the printer profile:
 
-   <img src="images/3-select-printer.png" width="600" alt="Printer profile file">
+   <img src="3-select-printer.png" width="600" alt="Printer profile file">
 
 4. Import the filament profiles you want:
 
-   <img src="images/4-select-filament.png" width="600" alt="Filament profile files">
+   <img src="4-select-filament.png" width="600" alt="Filament profile files">
 
 5. Import the process profiles you want:
 
-   <img src="images/5-select-process.png" width="600" alt="Process profile files">
+   <img src="5-select-process.png" width="600" alt="Process profile files">
 
 6. Select the printer profile ending in **"V4.90 -wipetower fix"**, then your filament and process profiles.
 
-   <img src="images/6-choose-profiles.png" width="800" alt="Printer, filament and process selection">
+   <img src="6-choose-profiles.png" width="800" alt="Printer, filament and process selection">
 
 ## Connect the printer
 
 Enter host type, IP address, API key and serial number in the print host settings.
 
-<img src="images/connect-printer.webp" width="600" alt="Print host settings dialog">
+<img src="connect-printer.webp" width="600" alt="Print host settings dialog">
 
 ## Soft TPU extruder mod
 
 The stock extruder handles TPU down to 90A. The included STP part allows TPU down to 70A. I recommend printing it in nylon (PETG also works). It may need some sanding to fit.
 
-<img src="images/tpu-mod-1.jpg" width="300" alt="Soft TPU extruder mod"> <img src="images/tpu-mod-2.jpg" width="300" alt="Soft TPU extruder mod, detail">
+<img src="tpu-mod-1.jpg" width="300" alt="Soft TPU extruder mod"> <img src="tpu-mod-2.jpg" width="300" alt="Soft TPU extruder mod, detail">
 
 ## Tools
 
